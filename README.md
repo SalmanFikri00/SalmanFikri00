@@ -1,4 +1,4 @@
-<h2 align="left">Hi 👋! My name is Salman Fikri and I'm a Student, from SMKN 26 Jakarta</h2>
+<h2 align="left">Hi 👋! My name is Salman Fikri and I'm a Software Engineer</h2>
 
 ###
 
